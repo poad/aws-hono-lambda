@@ -13,7 +13,7 @@ audit:
 
 minimumReleaseAge: 10080 # 7 days in minutes
 minimumReleaseAgeExclude:
-  - pnpm@12.23.0
+  - pnpm@12.25.1
 
   - '@solidjs/babel-plugin@2.0.0'
   - '@solidjs/compiler-darwin-arm64@2.0.0'
@@ -22,10 +22,10 @@ minimumReleaseAgeExclude:
   - '@solidjs/compiler-linux-x64-gnu@2.0.0'
   - '@solidjs/compiler-wasm32-wasi@2.0.0'
   - '@solidjs/compiler-win32-x64-msvc@2.0.0'
-  - '@solidjs/compiler@2.0.0'
-  - '@solidjs/web@2.0.3'
-  - '@solidjs/signals@2.0.3'
-  - solid-js@2.0.3
+  - '@solidjs/compiler@2.0.2'
+  - '@solidjs/web@2.0.4'
+  - '@solidjs/signals@2.0.4'
+  - solid-js@2.0.4
   - eslint-plugin-solid@0.20.0
   - '@solidjs/router@2.0.0'
   - '@solidjs/vite-plugin@3.0.1'
