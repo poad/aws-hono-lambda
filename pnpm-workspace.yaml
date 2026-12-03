@@ -13,7 +13,7 @@ audit:
 
 minimumReleaseAge: 10080 # 7 days in minutes
 minimumReleaseAgeExclude:
-  - pnpm@12.25.1
+  - pnpm@12.26.0
 
   - '@solidjs/babel-plugin@2.0.0'
   - '@solidjs/compiler-darwin-arm64@2.0.0'
@@ -29,6 +29,7 @@ minimumReleaseAgeExclude:
   - eslint-plugin-solid@0.20.0
   - '@solidjs/router@2.0.0'
   - '@solidjs/vite-plugin@3.0.1'
+  - node@26.14.0
 
 overrides:
   chokidar: '>=5'
