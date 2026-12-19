@@ -12,20 +12,20 @@
     "lint-fix": "oxlint --fix"
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^26.6.11",
-    "aws-cdk": "^2.1149.0",
+    "@types/aws-lambda": "^8.10.165",
+    "@types/node": "^26.6.12",
+    "aws-cdk": "^2.1150.0",
     "esbuild": "^0.28.2",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.278.0",
+    "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.8.1",
-    "hono": "^5.0.0-rc.1"
+    "hono": "^5.0.1"
   }
 }
