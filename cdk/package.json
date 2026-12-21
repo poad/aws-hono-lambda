@@ -18,7 +18,7 @@
     "esbuild": "^0.28.2",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vite": "^8.4.2",
     "vitest": "^5.1.2"
@@ -26,6 +26,6 @@
   "dependencies": {
     "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.8.1",
-    "hono": "^5.0.1"
+    "hono": "^5.0.2"
   }
 }
