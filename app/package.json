@@ -14,11 +14,11 @@
   },
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "solid-devtools": "^0.34.5",
     "typescript": "^7.0.2",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vite-plugin-pages": "^0.33.3",
     "vitest": "^5.1.2"
   },
